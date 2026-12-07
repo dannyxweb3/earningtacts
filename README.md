@@ -112,7 +112,7 @@ PPT 小红书蓝海项目，每天十分钟，一月两万+，喂饭式教学，
 
 你审查源码会有大发现，为什么敢说免费画图：
 
-**案例链接：** [Stable Diffusion Web](https://stablediffusionweb.com/)
+**案例链接：** [Yeri AI (原 Stable Diffusion Web)](https://yeri.ai/)
 
 就这站，我发现了为什么人家敢免费提供 SD 画图，作为程序员审查源码后你就看懂了为什么他可以做到。
 
